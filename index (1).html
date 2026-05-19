@@ -1,0 +1,188 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Data Diri dan hobi/Olahraga</title>  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* PARALLAX BACKGROUND */
+    .parallax {
+      background-image: url('https://images.unsplash.com/photo-1508609349937-5ec4ae374ebf');
+      height: 100vh;
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+
+    .parallax h1 {
+      font-size: 40px;
+      background: rgba(0,0,0,0.5);
+      padding: 15px 25px;
+      border-radius: 10px;
+      animation: fadeDown 1s ease;
+    }
+
+    nav {
+      background: #34495e;
+      text-align: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 0.6s ease;
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .profile {
+      text-align: center;
+    }
+
+    .profile img {
+      width: 120px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      animation: fadeUp 1s ease;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-30px);} 
+      to { opacity: 1; transform: translateY(0);} 
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px);} 
+      to { opacity: 1; transform: translateY(0);} 
+    }
+  </style></head>
+<body><!-- PARALLAX SECTION --><div class="parallax">
+  <h1>Website Data Diri & Olahraga</h1>
+</div><nav>
+  <a href="#data">Data Diri</a>
+  <a href="#hobi">Hobi</a>
+  <a href="#tentang olahraga">tentang Olahraga</a>
+  <a href="#olahraga">olahraga</a>
+  <a href="#manfaat olahraga">manfaat olahraga</a>
+</nav><div class="container">  <div class="card" id="data">
+    <h2>Data Diri</h2>
+    <div class="profile">
+      <img src="https://via.placeholder.com/120" alt="Foto Profil">
+      <p><b>Nama:</b> Marvel candra purnama</p>
+      <p><b>Umur:</b> 17 Tahun</p>
+      <p><b>Alamat:</b> Indonesia</p>
+    </div>
+  </div>  <div class="card" id="hobi">
+    <h2>Hobi Saya</h2>
+    <ul>
+      
+      <li>Bermain Game 🎮</li>
+      <li>Olahraga ⚽</li>
+      <li>Mendengarkan Musik 🎵</li>
+      <li>Menonton Film 🎬</li>
+    </ul>
+  
+  </div>  <div class="card" id="tentang olahraga">
+    <h2>Tentang Olahraga</h2>
+    <p>Olahraga adalah aktivitas fisik yang penting untuk menjaga kesehatan tubuh dan meningkatkan kebugaran.</p>
+    </ul> 
+    
+  </div> <div class="card" id="olahraga">
+  <h3> jenis olahraga</h3>
+  <li>Sepak Bola</li>
+  <li>Basket</li>
+  <li>Lari</li>
+  <li>Berenang</li>
+  <li>Bulu Tangkis</li>
+</ul>
+
+  </div> <div class="card" id="manfaat olahraga">
+<h4>Manfaat Olahraga</h4>
+<ul>
+  <li>Meningkatkan kesehatan jantung</li>
+  <li>Menjaga berat badan</li>
+  <li>Meningkatkan stamina</li>
+  <li>Mengurangi stres</li>
+</ul>
+
+  </div></div><footer>
+  <p>© 2026 Website Pribadi dan olahraga</p>
+</footer><script>
+  const cards = document.querySelectorAll('.card');
+
+  window.addEventListener('scroll', () => {
+    const trigger = window.innerHeight * 0.85;
+
+    cards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+
+      if(top < trigger) {
+        card.classList.add('show');
+      }
+    });
+  });
+</script></body>
+</html>
